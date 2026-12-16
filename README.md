@@ -10,7 +10,7 @@ A model reads 4 seconds of brain recording (EEG) and guesses whether the person 
 
 19 of the 21 test people scored above 50%.
 
-![Final scores](figures/final_scores.png)
+![Final scores](Figures/final_scores.png)
 
 ## The idea in plain words
 
@@ -27,12 +27,12 @@ For a model that has never seen the person, it is a solid result. Chance is 50%.
 **Why does it work better for some people?**
 Brain signals differ a lot between people. Accuracy ranged from 40% to 100% per person, with a middle value of 67%.
 
-![Accuracy per person](figures/per_person.png)
+![Accuracy per person](Figures/per_person.png)
 
 **Does it favour one hand?**
 No. Left was guessed correctly 332 of 478 times (69%), right 340 of 467 times (73%).
 
-![Left vs right](figures/left_right.png)
+![Left vs right](Figures/left_right.png)
 
 **Why only 21 of the 64 sensors?**
 The model uses only the sensors over the brain's movement area. Sensors near the eyes were left out: with them, scores look higher, but the extra comes mostly from eye movements toward the target on the screen, not from the imagined movement.
